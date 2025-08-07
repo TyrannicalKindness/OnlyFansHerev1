@@ -1,0 +1,41 @@
+Description of the "Was" orange button style:
+- Class: fire-bubble
+- Background: linear gradient with fiery colors (#ff4500, #ff8c00, #ffd700)
+- Text color: white
+- Box shadow: glowing orange with inset and outer shadows
+- Animation: flickering effect with brightness and shadow changes
+- Rounded corners: border-radius 12px
+- Font weight: bold
+- Additional fire particle elements for flame effect (small glowing dots)
+- Text decoration: none
+- Position: relative with some padding and margin
+
+Description of the "Now" ice button style:
+- Class: ice-cube-bubble or current-price-bubble
+- Background: linear gradient with icy blue colors (#a0d8ef, #d0f0ff)
+- Text color: white
+- Box shadow: glowing blue with inset and outer shadows
+- Rounded corners: border-radius 12px
+- Font weight: 700 to 900 (bold)
+- Font size: slightly larger (1.1rem)
+- Text shadow: glowing white with thin black outline for contrast
+- Padding: moderate padding for bubble shape
+- Position: relative with margin-left for spacing
+- No animation, but visually glowing and crisp
+
+These styles create a visually distinct "Was" price button with fiery orange flickering effect and a "Now" price button with a cool icy glow effect, suitable for highlighting price changes in a product carousel or price display.
+
+You can apply these styles by using the respective CSS classes and HTML structure as seen in the price-bubble.css file.
+
+Additional note:
+The "Was" button uses the "fire-bubble" class with animated flickering flames and fire particles for a dynamic fiery effect.
+The "Now" button uses the "ice-cube-bubble" class with a glowing icy blue gradient and subtle text shadow for a crisp, cool appearance.
+
+New note - Nav bar and logo font style :
+- Font family: 'Poppins', sans-serif (loaded from Google Fonts)
+- Font weights used: 400 (normal), 600 (semi-bold)
+- The nav bar and logo use the Poppins font for a clean, modern look
+- The font style is consistent across nav links and logo text
+- Ensure to include the Google Fonts link in the <head> section to load the font:
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+- This font style can be replicated elsewhere by applying 'font-family: "Poppins", sans-serif;' and using appropriate font-weight (400 or 600)

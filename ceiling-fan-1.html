@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ceiling Fan 1 - OnlyFansHere</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/price-bubble.css" />
 </head>
 <body>
   <header class="sticky-header">
@@ -12,9 +13,9 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
+<a href="catalogue.html" class="dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
@@ -27,44 +28,51 @@
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
   <main class="container product-page">
     <section class="product-gallery">
       <div class="main-image" title="Ceiling Fan 1">
-        <span style="font-size: 6rem; display: inline-block;">🌀</span>
+        <img id="main-product-image" src="https://ae01.alicdn.com/kf/S485b0e258aea49b992af329f3d418f6eq.jpg" alt="Ceiling Fan 1" />
       </div>
       <div class="thumbnail-images">
-        <span class="thumbnail active" title="Ceiling Fan 1" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Ceiling Fan 1 Image 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Ceiling Fan 1 Image 3" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
+        <img src="https://ae01.alicdn.com/kf/S485b0e258aea49b992af329f3d418f6eq.jpg" alt="Ceiling Fan 1" class="thumbnail active" />
+        <img src="https://ae01.alicdn.com/kf/Sb234d62c8f87489d8bc4c060f8b4b0f5A.jpg" alt="Ceiling Fan 1 Image 2" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S722290a0b1244ff6a085d66106c8bcb5n.jpg" alt="Ceiling Fan 1 Image 3" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S2bf4dc033219487bb6362b0533c691deB.jpg" alt="Ceiling Fan 1 Image 4" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S273cb13b95b741aa8355d36859fe7229i.jpg" alt="Ceiling Fan 1 Image 5" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/Sfbb91d523a1e49159cda6b9c2ff8ebebJ.jpg" alt="Ceiling Fan 1 Image 6" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S4e84e589449e4fe6af0fc28687b4ac760.jpg" alt="Ceiling Fan 1 Image 7" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/Sde0db8725198472dba121eca4d637c8a4.jpg" alt="Ceiling Fan 1 Image 8" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S6d5c50f19da9416c898e64869da2f280h.jpg" alt="Ceiling Fan 1 Image 9" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S4e5f0bace94849a098f609799425b715w.jpg" alt="Ceiling Fan 1 Image 10" class="thumbnail" />
       </div>
     </section>
 
     <section class="product-details">
       <h1>Ceiling Fan 1</h1>
-      <p class="price">
-        <span class="old-price">£54.99</span>
-        <span class="current-price">£49.99</span>
+      <p class="old-price-bubble fire-bubble">Was £24.99
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
       </p>
-      <div class="color-options">
-        <label>Color:</label>
-        <select>
-          <option>White</option>
-          <option>Black</option>
-          <option>Brown</option>
-        </select>
-      </div>
-      <button class="btn add-to-cart">Add to Cart</button>
+      <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £14.99</p>
+      <!-- Remove color options as per user request -->
+      <!-- Add to Cart button removed as per request -->
+      <!-- <button class="btn add-to-cart">Add to Cart</button> -->
+
+      <a href="https://buy.stripe.com/test_14k9Bz6qQ0qQ0Q0aEE" class="btn buy-now" target="_blank" rel="noopener noreferrer" style="background-color: #1877f2; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 5px; cursor: pointer; display: inline-block; margin: 1rem 0; text-align: center; text-decoration: none;">Buy Now</a>
 
       <section class="description">
         <h2>Description</h2>
         <p>
-          Modern ceiling fan with remote control, energy efficient motor, and quiet operation.
+          Efficient and stylish ceiling fan for modern homes.
         </p>
       </section>
 
@@ -86,13 +94,17 @@
           <article class="product-card">
             <img src="Images/Ceiling Fan 2/ceiling-fan-2-main.jpg" alt="Ceiling Fan 2" />
             <h3>Ceiling Fan 2</h3>
-            <p class="price">£54.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£69.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£54.99</span> </span>
+            </p>
             <a href="ceiling-fan-2.html" class="btn">View</a>
           </article>
           <article class="product-card">
             <img src="Images/Ceiling Fan 3/ceiling-fan-3-main.jpg" alt="Ceiling Fan 3" />
             <h3>Ceiling Fan 3</h3>
-            <p class="price">£52.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£64.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£52.99</span> </span>
+            </p>
             <a href="ceiling-fan-3.html" class="btn">View</a>
           </article>
         </div>

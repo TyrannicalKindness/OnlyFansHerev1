@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Ceiling Fan 2 - OnlyFansHere</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/price-bubble.css" />
 </head>
 <body>
   <header class="sticky-header">
@@ -12,9 +13,9 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
+<a href="catalogue.html" class="dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
@@ -27,39 +28,44 @@
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
   <main class="container product-page">
     <section class="product-gallery">
       <div class="main-image" title="Ceiling Fan 2">
-        <span style="font-size: 6rem; display: inline-block;">🌀</span>
+        <img id="main-product-image" src="Images/Ceiling Fan 2/CF1.png" alt="Hanging Drone Fan Light E26 E27 Socket Fan with LED Light Remote Control Dimming Silent Drone Shape Ceiling Fan Lamp for Bedroom" />
       </div>
       <div class="thumbnail-images">
-        <span class="thumbnail active" title="Ceiling Fan 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Ceiling Fan 2 Image 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Ceiling Fan 2 Image 3" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
+        <img src="Images/Ceiling Fan 2/CF1.png" alt="Hanging Drone Fan Light E26 E27 Socket Fan with LED Light Remote Control Dimming Silent Drone Shape Ceiling Fan Lamp for Bedroom" class="thumbnail active" />
+        <img src="Images/Ceiling Fan 2/CF2.png" alt="Ceiling Fan 2 Image 2" class="thumbnail" />
+        <img src="Images/Ceiling Fan 2/CF3.png" alt="Ceiling Fan 2 Image 3" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S6a193471a1bc4231bdf0bdff7904501f5.jpg" alt="Ceiling Fan 2 Image 4" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S2ff77e2c1d8e4144a3f32b6e5e085812q.jpg" alt="Ceiling Fan 2 Image 5" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/Sf876bd849ae14c48974662e2a09b8fedN.jpg" alt="Ceiling Fan 2 Image 6" class="thumbnail" />
+        <img src="https://ae01.alicdn.com/kf/S0be18782f6484385afe4be71b159431a1.jpg" alt="Ceiling Fan 2 Image 7" class="thumbnail" />
       </div>
     </section>
 
     <section class="product-details">
-      <h1>Ceiling Fan 2</h1>
-      <p class="price">
-        <span class="old-price">£59.99</span>
-        <span class="current-price">£54.99</span>
+      <h1>Hanging Drone Fan Light E26 E27 Socket Fan with LED Light Remote Control Dimming Silent Drone Shape Ceiling Fan Lamp for Bedroom</h1>
+      <p class="old-price-bubble fire-bubble">Was £49.99
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
       </p>
-      <div class="color-options">
-        <label>Color:</label>
-        <select>
-          <option>White</option>
-          <option>Black</option>
-          <option>Brown</option>
-        </select>
-      </div>
-      <button class="btn add-to-cart">Add to Cart</button>
+      <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £29.99</p>
+      <!-- Color options removed as per user request -->
+
+      <!-- Add to Cart button removed as per user request -->
+      <!-- <button class="btn add-to-cart">Add to Cart</button> -->
+
+      <a href="https://buy.stripe.com/test_14k9Bz6qQ0qQ0Q0aEE" class="btn buy-now" target="_blank" rel="noopener noreferrer" style="background-color: #1877f2; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 5px; cursor: pointer; display: inline-block; margin: 1rem 0; text-align: center; text-decoration: none;">Buy Now</a>
 
       <section class="description">
         <h2>Description</h2>
@@ -86,13 +92,17 @@
           <article class="product-card">
             <img src="Images/Ceiling Fan 1/ceiling-fan-1-main.jpg" alt="Ceiling Fan 1" />
             <h3>Ceiling Fan 1</h3>
-            <p class="price">£49.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£24.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£14.99</span> </span>
+            </p>
             <a href="ceiling-fan-1.html" class="btn">View</a>
           </article>
           <article class="product-card">
             <img src="Images/Ceiling Fan 3/ceiling-fan-3-main.jpg" alt="Ceiling Fan 3" />
             <h3>Ceiling Fan 3</h3>
-            <p class="price">£52.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£64.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£52.99</span> </span>
+            </p>
             <a href="ceiling-fan-3.html" class="btn">View</a>
           </article>
         </div>

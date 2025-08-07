@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Home Fan 3 - OnlyFansHere</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/price-bubble.css" />
 </head>
 <body>
   <header class="sticky-header">
@@ -12,45 +13,52 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
+            <a href="catalogue.html" class="dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
               <li><a href="desk-fans.html">Desk Fans</a></li>
               <li><a href="ceiling-fans.html">Ceiling Fans</a></li>
               <li><a href="home-fans.html" class="active">Home Fans</a></li>
+              <li><a href="Budget-Fans.html">Budget Fans</a></li>
             </ul>
           </li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
   <main class="container product-page">
-    <section class="product-gallery">
-      <div class="main-image" title="Home Fan 3">
-        <span style="font-size: 6rem; display: inline-block;">🌀</span>
+      <section class="product-gallery">
+      <div class="main-image" title="Homcom 3-in-1 Air-Conditioner">
+        <img id="main-product-image" src="Images/Home Fan 3/Home Fan 3 Main.png" alt="Homcom 3-in-1 Air-Conditioner" />
       </div>
       <div class="thumbnail-images">
-        <span class="thumbnail active" title="Home Fan 3" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Home Fan 3 Image 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Home Fan 3 Image 3" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
+        <img src="Images/Home Fan 3/Home Fan 3 (1).png" alt="Homcom 3-in-1 Air-Conditioner" class="thumbnail active" />
+        <img src="Images/Home Fan 3/Home Fan 3 (3).png" alt="Homcom 3-in-1 Air-Conditioner Image 2" class="thumbnail" />
+        <img src="Images/Home Fan 3/Home Fan 3 (4).png" alt="Homcom 3-in-1 Air-Conditioner Image 3" class="thumbnail" />
+        <img src="Images/Home Fan 3/Home Fan 3 (5).png" alt="Homcom 3-in-1 Air-Conditioner Image 4" class="thumbnail" />
+        <img src="Images/Home Fan 3/Home Fan 3 (6).png" alt="Homcom 3-in-1 Air-Conditioner Image 5" class="thumbnail" />
       </div>
     </section>
 
     <section class="product-details">
-      <h1>Home Fan 3</h1>
-      <p class="price">
-        <span class="old-price">£32.99</span>
-        <span class="current-price">£29.99</span>
+      <h1>Homcom 3-in-1 Air-Conditioner</h1>
+      <p class="old-price-bubble fire-bubble">Was £200
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
       </p>
+      <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £79.99</p>
       <div class="color-options">
         <label>Color:</label>
         <select>
@@ -59,7 +67,10 @@
           <option>Silver</option>
         </select>
       </div>
-      <button class="btn add-to-cart">Add to Cart</button>
+      <!-- Add to Cart button removed as per request -->
+      <!-- <button class="btn add-to-cart">Add to Cart</button> -->
+
+      <a href="https://buy.stripe.com/test_14k9Bz6qQ0qQ0Q0aEE" class="btn buy-now" target="_blank" rel="noopener noreferrer" style="background-color: #1877f2; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 5px; cursor: pointer; display: inline-block; margin: 1rem 0; text-align: center; text-decoration: none;">Buy Now</a>
 
       <section class="description">
         <h2>Description</h2>
@@ -86,13 +97,17 @@
           <article class="product-card">
             <img src="Images/Home Fan 1/home-fan-1-main.jpg" alt="Home Fan 1" />
             <h3>Home Fan 1</h3>
-            <p class="price">£34.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£49.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£34.99</span> </span>
+            </p>
             <a href="home-fan-1.html" class="btn">View</a>
           </article>
           <article class="product-card">
             <img src="Images/Home Fan 2/home-fan-2-main.jpg" alt="Home Fan 2" />
             <h3>Home Fan 2</h3>
-            <p class="price">£32.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£39.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£32.99</span> </span>
+            </p>
             <a href="home-fan-2.html" class="btn">View</a>
           </article>
         </div>

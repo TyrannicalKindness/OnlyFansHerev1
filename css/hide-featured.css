@@ -1,0 +1,10 @@
+/* Hide Featured button in navigation across all pages */
+.nav-menu li a[href="featured.html"],
+.nav-links li a[href="featured.html"] {
+    display: none !important;
+}
+
+/* Ensure Featured button is hidden in dropdown menus as well */
+.dropdown-content li a[href="featured.html"] {
+    display: none !important;
+}

@@ -4,7 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Home Fans - OnlyFansHere</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/price-bubble.css" />
 </head>
 <body>
   <header class="sticky-header">
@@ -12,24 +14,26 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
+            <a href="catalogue.html" class="dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
               <li><a href="desk-fans.html">Desk Fans</a></li>
               <li><a href="ceiling-fans.html">Ceiling Fans</a></li>
               <li><a href="home-fans.html" class="active">Home Fans</a></li>
+              <li><a href="Budget-Fans.html">Budget Fans</a></li>
             </ul>
           </li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
@@ -39,21 +43,39 @@
       <div class="product-grid">
         <!-- Placeholder home fan products -->
         <article class="product-card">
-          <span title="Home Fan 1" style="font-size: 4rem; display: inline-block;">🌀</span>
-          <h3>Home Fan 1</h3>
-          <p class="price">£29.99</p>
+          <img src="Images/Home Fan 1/home fan 1 (1).png" alt="Homcom Metal Home Fan" />
+          <h3>Homcom Metal Home Fan</h3>
+          <p class="old-price-bubble fire-bubble">Was £49.99
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+          </p>
+          <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £29.99</p>
           <a href="home-fan-1.html" class="btn">View</a>
         </article>
         <article class="product-card">
-          <span title="Home Fan 2" style="font-size: 4rem; display: inline-block;">🌀</span>
-          <h3>Home Fan 2</h3>
-          <p class="price">£34.99</p>
+          <img src="Images/Home Fan 2/Home Fan 2 (1).png" alt="Homcom Air-Conditioner" />
+          <h3>Homcom Air-Conditioner</h3>
+          <p class="old-price-bubble fire-bubble">Was £119.99
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+          </p>
+          <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £59.99</p>
           <a href="home-fan-2.html" class="btn">View</a>
         </article>
         <article class="product-card">
-          <span title="Home Fan 3" style="font-size: 4rem; display: inline-block;">🌀</span>
-          <h3>Home Fan 3</h3>
-          <p class="price">£27.99</p>
+          <img src="Images/Home Fan 3/Home Fan 3 Main.png" alt="Homcom 3-in-1 Air-Conditioner" />
+          <h3>Homcom 3-in-1 Air-Conditioner</h3>
+          <p class="old-price-bubble fire-bubble">Was £200
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+            <span class="fire-particle"></span>
+          </p>
+          <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £79.99</p>
           <a href="home-fan-3.html" class="btn">View</a>
         </article>
         <!-- Add more home fan products as needed -->

@@ -7,12 +7,12 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <header class="sticky-header">
-    <div class="container header-container">
+  <header class="sticky-header" style="margin-top: 70px; background-color: #1877F2; padding: 15px;">
+    <div class="container header-container" style="max-width: 1200px; margin: 0 auto; padding: 0;">
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
             <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
             <ul class="dropdown-content">
@@ -27,9 +27,10 @@
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
@@ -41,19 +42,25 @@
         <article class="product-card">
           <img src="Images/Car Fan 1/car-fan-1-main.jpg" alt="Car Fan 1" />
           <h3>Car Fan 1</h3>
-          <p class="price">£29.99</p>
+          <p class="price price-bubble">
+            <span class="old-price-bubble">£39.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£29.99</span> </span>
+          </p>
           <a href="car-fan-1.html" class="btn">View</a>
         </article>
         <article class="product-card">
           <img src="Images/Car Fan 2/car-fan-2-main.jpg" alt="Car Fan 2" />
           <h3>Car Fan 2</h3>
-          <p class="price">£34.99</p>
+          <p class="price price-bubble">
+            <span class="old-price-bubble">£44.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£34.99</span> </span>
+          </p>
           <a href="car-fan-2.html" class="btn">View</a>
         </article>
         <article class="product-card">
           <img src="Images/Car Fan 3/car-fan-3-main.jpg" alt="Car Fan 3" />
           <h3>Car Fan 3</h3>
-          <p class="price">£27.99</p>
+          <p class="price price-bubble">
+            <span class="old-price-bubble">£37.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£27.99</span> </span>
+          </p>
           <a href="car-fan-3.html" class="btn">View</a>
         </article>
         <!-- Add more car fan products as needed -->

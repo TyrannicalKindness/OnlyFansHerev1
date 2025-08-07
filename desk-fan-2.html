@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Desk Fan 2 - OnlyFansHere</title>
+  <title>Desk Fan 2</title>
   <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/price-bubble.css" />
 </head>
 <body>
   <header class="sticky-header">
@@ -12,9 +13,9 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="dropbtn">Catalogue &#x25BC;</a>
+<a href="catalogue.html" class="dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
@@ -27,39 +28,42 @@
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
+      <!-- Cart icon removed as per request -->
+      <!-- <div class="cart-icon" aria-label="Shopping Cart">
         🛒 <span id="cart-count">0</span>
-      </div>
+      </div> -->
     </div>
   </header>
 
   <main class="container product-page">
     <section class="product-gallery">
       <div class="main-image" title="Desk Fan 2">
-        <span style="font-size: 6rem; display: inline-block;">🌀</span>
+        <img id="main-product-image" src="https://ae01.alicdn.com/kf/Sfaf2e15ad40a40bb90a01d483db672cfI.jpg" alt="Desk Fan 2" />
       </div>
       <div class="thumbnail-images">
-        <span class="thumbnail active" title="Desk Fan 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Desk Fan 2 Image 2" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
-        <span class="thumbnail" title="Desk Fan 2 Image 3" style="font-size: 3rem; display: inline-block; cursor: default;">🌀</span>
+        <img class="thumbnail active" id="thumb-img-1" src="https://ae01.alicdn.com/kf/Sfaf2e15ad40a40bb90a01d483db672cfI.jpg" alt="Desk Fan 2 Image 1" title="Desk Fan 2 Image 1" />
+        <img class="thumbnail" id="thumb-img-2" src="https://ae01.alicdn.com/kf/S4ccffd814b1d46dcaf189fa118b7dca7j.jpg" alt="Desk Fan 2 Image 2" title="Desk Fan 2 Image 2" />
+        <img class="thumbnail" id="thumb-img-3" src="https://ae01.alicdn.com/kf/Sf011aec166464f91a832cefcb43d7ae1t.jpg" alt="Desk Fan 2 Image 3" title="Desk Fan 2 Image 3" />
+        <img class="thumbnail" id="thumb-img-4" src="https://ae01.alicdn.com/kf/Sec12136c1df24f188898b0009dc2e8b7q.jpg" alt="Desk Fan 2 Image 4" title="Desk Fan 2 Image 4" />
+        <img class="thumbnail" id="thumb-img-5" src="https://ae01.alicdn.com/kf/S656c835b05784261af8a8ea16dda461cq.jpg" alt="Desk Fan 2 Image 5" title="Desk Fan 2 Image 5" />
+        <img class="thumbnail" id="thumb-img-6" src="https://ae01.alicdn.com/kf/S5504c9458d744fe6b5cf4b4326786b3a3.jpg" alt="Desk Fan 2 Image 6" title="Desk Fan 2 Image 6" />
       </div>
     </section>
 
     <section class="product-details">
       <h1>Desk Fan 2</h1>
-      <p class="price">
-        <span class="old-price">£27.99</span>
-        <span class="current-price">£24.99</span>
+      <p class="old-price-bubble fire-bubble">Was £34.99
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
+        <span class="fire-particle"></span>
       </p>
-      <div class="color-options">
-        <label>Color:</label>
-        <select>
-          <option>Black</option>
-          <option>White</option>
-          <option>Silver</option>
-        </select>
-      </div>
-      <button class="btn add-to-cart">Add to Cart</button>
+      <p class="current-price-bubble ice-cube-bubble" style="margin-top: 0.2rem;">Now £23.99</p>
+      <!-- Remove color options as per user request -->
+      <!-- Add to Cart button removed as per request -->
+      <!-- <button class="btn add-to-cart">Add to Cart</button> -->
+
+      <a href="desk-fan-2.html" class="btn buy-now" style="background-color: #1877f2; color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 5px; cursor: pointer; display: inline-block; margin: 1rem 0; text-align: center; text-decoration: none;">View</a>
 
       <section class="description">
         <h2>Description</h2>
@@ -86,13 +90,17 @@
           <article class="product-card">
             <img src="Images/Desk Fan 1/desk-fan-1-main.jpg" alt="Desk Fan 1" />
             <h3>Desk Fan 1</h3>
-            <p class="price">£19.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£24.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£19.99</span> </span>
+            </p>
             <a href="desk-fan-1.html" class="btn">View</a>
           </article>
           <article class="product-card">
             <img src="Images/Desk Fan 3/desk-fan-3-main.jpg" alt="Desk Fan 3" />
             <h3>Desk Fan 3</h3>
-            <p class="price">£21.99</p>
+            <p class="price price-bubble">
+              <span class="old-price-bubble">£26.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£21.99</span> </span>
+            </p>
             <a href="desk-fan-3.html" class="btn">View</a>
           </article>
         </div>

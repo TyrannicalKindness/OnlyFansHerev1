@@ -4,12 +4,73 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Catalogue - OnlyFansHere</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
-  <!-- Swiper CSS CDN -->
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"
-  />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+  <style>
+    .category-section {
+      margin: 2rem 0;
+    }
+    .category-title {
+      font-size: 2rem;
+      font-weight: 600;
+      color: #007bff;
+      margin-bottom: 1rem;
+      font-family: 'Poppins', sans-serif;
+    }
+    .swiper {
+      width: 100%;
+      padding-bottom: 2rem;
+    }
+    .swiper-slide {
+      background: linear-gradient(145deg, #ffffff, #dbe9ff);
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(24,119,242,0.3);
+      padding: 1rem;
+      text-align: center;
+      user-select: none;
+    }
+    .swiper-slide img {
+      max-width: 100%;
+      height: 150px;
+      object-fit: contain;
+      border-radius: 5px;
+      margin-bottom: 0.75rem;
+    }
+    .product-name {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: #0056b3;
+      margin-bottom: 0.5rem;
+      font-family: 'Poppins', sans-serif;
+    }
+    .product-price {
+      font-weight: 400;
+      color: #007bff;
+      font-size: 1rem;
+      margin-bottom: 1rem;
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn {
+      background-color: #007bff;
+      color: white;
+      padding: 0.5rem 1.25rem;
+      border-radius: 30px;
+      font-weight: 600;
+      box-shadow: 0 4px 10px rgba(0,123,255,0.6);
+      transition: background-color 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      cursor: pointer;
+      user-select: none;
+      font-family: 'Poppins', sans-serif;
+    }
+    .btn:hover,
+    .btn:focus {
+      background-color: #0056b3;
+      outline: none;
+    }
+  </style>
 </head>
 <body>
   <header class="sticky-header">
@@ -17,51 +78,231 @@
       <a href="index.html" class="logo">OnlyFansHere</a>
       <nav>
         <ul class="nav-menu">
-          <li><a href="featured.html">Featured</a></li>
+          
           <li class="dropdown">
-            <a href="catalogue.html" class="active dropbtn">Catalogue &#x25BC;</a>
+            <a href="catalogue.html" class="active dropbtn">Catalogue</a>
             <ul class="dropdown-content">
               <li><a href="neck-fans.html">Neck Fans</a></li>
               <li><a href="hand-fans.html">Hand Fans</a></li>
               <li><a href="desk-fans.html">Desk Fans</a></li>
               <li><a href="ceiling-fans.html">Ceiling Fans</a></li>
               <li><a href="home-fans.html">Home Fans</a></li>
+              <li><a href="Budget-Fans.html">Budget Fans</a></li>
             </ul>
           </li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="delivery.html">Delivery</a></li>
         </ul>
       </nav>
-      <div class="cart-icon" aria-label="Shopping Cart">
-        🛒 <span id="cart-count">0</span>
-      </div>
     </div>
   </header>
 
   <main class="container">
-    <section class="featured-products">
-      <h2>Catalogue</h2>
-      <div class="product-grid">
-        <!-- Placeholder catalogue products -->
-        <article class="product-card">
-          <img src="Images/Hand Fan 1/1.webp" alt="Hand Fan 1" />
-          <h3>Hand Fan 1</h3>
-          <p class="price">£9.99</p>
-          <a href="hand-fan-1.html" class="btn">View</a>
-        </article>
-        <article class="product-card">
-          <img src="Images/Neck Fan 1/Neck Fan 1 (2).png" alt="Neck Fan 1" />
-          <h3>Neck Fan 1</h3>
-          <p class="price">£34.99</p>
-          <a href="neck-fan-1.html" class="btn">View</a>
-        </article>
-        <article class="product-card">
-          <img src="Images/Desk Fan 1/desk-fan-1-main.jpg" alt="Desk Fan 1" />
-          <h3>Desk Fan 1</h3>
-          <p class="price">£19.99</p>
-          <a href="desk-fan-1.html" class="btn">View</a>
-        </article>
-        <!-- Add more catalogue products as needed -->
+
+    <!-- Neck Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Neck Fans</h2>
+      <div class="swiper neck-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="Images/Neck Fan 1/Neck Fan 1 (3).png" alt="Warmco 10000mAh Neck Fan" />
+            <div class="product-name">Warmco 10000mAh Neck Fan</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£59.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£34.99</span> </span>
+            </div>
+            <a href="neck-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Neck Fan 2/Neck Fan 2 (1).png" alt="Bladeless Mini Hanging Neck Fan" />
+            <div class="product-name">Bladeless Mini Hanging Neck Fan</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£29.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£19.99</span> </span>
+            </div>
+            <a href="neck-fan-2.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Neck Fan 3/Neck Fan 3.webp" alt="Flagship Edition 12000mAh Bladeless Neck Fan with Lighting" />
+            <div class="product-name">Flagship Edition 12000mAh Bladeless Neck Fan with Lighting</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£49.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£27.99</span> </span>
+            </div>
+            <a href="neck-fan-3.html" class="btn">View</a>
+          </div>
+        </div>
+        <!-- Add Pagination -->
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Hand Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Hand Fans</h2>
+      <div class="swiper hand-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="Images/Hand Fan 1/1.webp" alt="Portable Handheld Fan with Digital Display" />
+            <div class="product-name">Portable Handheld Fan with Digital Display</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£19.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£14.99</span> </span>
+            </div>
+            <a href="hand-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Hand Fan 2/Hand Fan 2 (1).png" alt="Mini LED Display Hand Fan" />
+            <div class="product-name">Mini LED Display Hand Fan</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£19.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£8.99</span> </span>
+            </div>
+            <a href="hand-fan-2.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="https://i.etsystatic.com/60444955/r/il/9b0560/7016508463/il_1588xN.7016508463_g7rk.jpg" alt="Swarovski Inspired Luxurious HandHeld Fan" />
+            <div class="product-name">Swarovski Inspired Luxurious HandHeld Fan</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£69.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£39.99</span> </span>
+            </div>
+            <a href="hand-fan-3.html" class="btn">View</a>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Desk Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Desk Fans</h2>
+      <div class="swiper desk-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="Images/Desk Fan 1/Desk Fan 2 (1).png" alt="Desk Fan 1" />
+            <div class="product-name">Desk Fan 1</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£24.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£19.99</span> </span>
+            </div>
+            <a href="desk-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="https://ae01.alicdn.com/kf/Sfaf2e15ad40a40bb90a01d483db672cfI.jpg" alt="Desk Fan 2" />
+            <div class="product-name">Desk Fan 2</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£34.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£24.99</span> </span>
+            </div>
+            <a href="desk-fan-2.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Desk  Fan 3/Screenshot 2025-07-26 130117.png" alt="Desk Fan 3" />
+            <div class="product-name">Desk Fan 3</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£27.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£22.99</span> </span>
+            </div>
+            <a href="desk-fan-3.html" class="btn">View</a>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Ceiling Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Ceiling Fans</h2>
+      <div class="swiper ceiling-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="https://ae01.alicdn.com/kf/S485b0e258aea49b992af329f3d418f6eq.jpg" alt="Ceiling Fan 1" />
+            <div class="product-name">Ceiling Fan 1</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£24.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£14.99</span> </span>
+            </div>
+            <a href="ceiling-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Ceiling Fan 2/CF1.png" alt="Hanging Drone Fan Light E26 E27 Socket Fan with LED Light Remote Control Dimming Silent Drone Shape Ceiling Fan Lamp for Bedroom" />
+            <div class="product-name">Hanging Drone Fan Light E26 E27 Socket Fan with LED Light Remote Control Dimming Silent Drone Shape Ceiling Fan Lamp for Bedroom</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£49.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£29.99</span> </span>
+            </div>
+            <a href="ceiling-fan-2.html" class="btn">View</a>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    <!-- Home Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Home Fans</h2>
+      <div class="swiper home-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="Images/Home Fan 1/home fan 1 (1).png" alt="Homcom Metal Home Fan" />
+            <div class="product-name">Homcom Metal Home Fan</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£49.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£29.99</span> </span>
+            </div>
+            <a href="home-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Home Fan 2/Home Fan 2 (1).png" alt="Homcom Air-Conditioner" />
+            <div class="product-name">Homcom Air-Conditioner</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£119.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£59.99</span> </span>
+            </div>
+            <a href="home-fan-2.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Home Fan 3/Home Fan 3 Main.png" alt="Homcom 3-in-1 Air-Conditioner" />
+            <div class="product-name">Homcom 3-in-1 Air-Conditioner</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£200</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£79.99</span> </span>
+            </div>
+            <a href="home-fan-3.html" class="btn">View</a>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+
+    </section>
+
+    <!-- Budget Fans Section -->
+    <section class="category-section">
+      <h2 class="category-title">Budget Fans</h2>
+      <div class="swiper budget-fans-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="Images/Other/marlboro-gold-20s-real-genuine-cheap-british-fast-delivery-1.jpg" alt="Budget Fan 1" />
+            <div class="product-name">Budget Fan 1</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£14.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£9.99</span> </span>
+            </div>
+            <a href="budget-fan-1.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="https://ae01.alicdn.com/kf/Sfaf2e15ad40a40bb90a01d483db672cfI.jpg" alt="Desk Fan 2" />
+            <div class="product-name">Desk Fan 2</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£13.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£8.99</span> </span>
+            </div>
+            <a href="desk-fan-2.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Other/marlboro-gold-20s-real-genuine-cheap-british-fast-delivery-3.jpg" alt="Budget Fan 3" />
+            <div class="product-name">Budget Fan 3</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£12.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£7.99</span> </span>
+            </div>
+            <a href="budget-fan-3.html" class="btn">View</a>
+          </div>
+          <div class="swiper-slide">
+            <img src="Images/Other/marlboro-gold-20s-real-genuine-cheap-british-fast-delivery-4.jpg" alt="Budget Fan 4" />
+            <div class="product-name">Budget Fan 4</div>
+            <div class="product-price price-bubble">
+              <span class="old-price-bubble">£11.99</span><span class="price-pointer">:</span><span class="current-price-bubble"> <span class="current-price">£6.99</span> </span>
+            </div>
+            <a href="budget-fan-4.html" class="btn">View</a>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
       </div>
     </section>
   </main>
@@ -73,6 +314,85 @@
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-  <script src="js/scripts.js"></script>
+  <script>
+    const neckFansSwiper = new Swiper('.neck-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.neck-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+    const handFansSwiper = new Swiper('.hand-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.hand-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+    const deskFansSwiper = new Swiper('.desk-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.desk-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+    const ceilingFansSwiper = new Swiper('.ceiling-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.ceiling-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+    const homeFansSwiper = new Swiper('.home-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.home-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+    const budgetFansSwiper = new Swiper('.budget-fans-swiper', {
+      slidesPerView: 3,
+      spaceBetween: 20,
+      pagination: {
+        el: '.budget-fans-swiper .swiper-pagination',
+        clickable: true,
+      },
+      breakpoints: {
+        320: { slidesPerView: 1 },
+        640: { slidesPerView: 2 },
+        900: { slidesPerView: 3 },
+      },
+    });
+  </script>
 </body>
 </html>

@@ -1,0 +1,80 @@
+/* Sale banner inspired by Bitcine.app’s modern, high-contrast design */
+.sale-banner {
+  background-color: #ff0000;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px 0;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.sale-banner-text {
+  font-size: 24px;
+  font-weight: 700;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 10px #fff;
+  display: inline;
+  margin-right: 20px;
+}
+
+.countdown {
+  display: inline-flex;
+  gap: 15px;
+  font-size: 20px;
+  font-weight: 700;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000, 0 0 8px #fff;
+}
+
+.countdown span {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Adjust navigation bar margin to prevent overlap */
+.sticky-header {
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .sale-banner {
+    padding: 10px 0;
+  }
+  .sale-banner-text {
+    font-size: 18px;
+    margin-right: 10px;
+  }
+  .countdown {
+    font-size: 16px;
+    gap: 10px;
+  }
+  .countdown span {
+    padding: 3px 8px;
+  }
+  .sticky-header {
+    margin-top: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .sale-banner {
+    padding: 8px 0;
+  }
+  .sale-banner-text {
+    font-size: 16px;
+    margin-right: 8px;
+  }
+  .countdown {
+    font-size: 14px;
+    gap: 8px;
+  }
+  .countdown span {
+    padding: 2px 6px;
+  }
+  .sticky-header {
+    margin-top: 45px;
+  }
+}
